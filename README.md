@@ -15,3 +15,5 @@ vp check
 vp run -r test
 vp run -r build
 ```
+
+This repository is the home for configs shared across projects. See `packages/` for each config.
